@@ -48,7 +48,7 @@ This project demonstrates a Retrieval-Augmented Generation (RAG) system that all
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/nithinsankarbahunadam/RAG-Powered-Intelligent-Document-QA-System-.git
+   git clone https://github.com/binduattipatla/RAG-Powered-Intelligent-Document-QA-System-.git
    cd rag-pdf-qa
 2. **Create and activate a virtual environment:**
    ```bash
