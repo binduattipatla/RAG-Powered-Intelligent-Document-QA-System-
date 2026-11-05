@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+ragenv/
+
+# Secrets
+.env
+
+# Local data & persisted indexes
+storage/
+data/*
+!data/.gitkeep
+
+# Notebooks / editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
