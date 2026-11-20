@@ -11,7 +11,8 @@ from rag_qa.config import load_settings
 from rag_qa.engine import Answer, DocumentQA
 
 
-def _print_answer(answer: Answer, show_sources: bool, out=sys.stdout) -> None:
+def _print_answer(answer: Answer, show_sources: bool, out=None) -> None:
+    out = out or sys.stdout
     print(textwrap.fill(answer.text, width=100, replace_whitespace=False), file=out)
     if show_sources and answer.sources:
         print("\nSources:", file=out)
